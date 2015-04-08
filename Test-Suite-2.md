@@ -19,4 +19,4 @@ Precondition: The computer is turned on and has an active connection to a networ
 
 Steps: Open the Google Chrome Browser. Open the file titled “index.html”, that is inside the downloaded zip file, in Google Chrome.
 
-Postcondition: The browser displays a website with a title, and a bar chart with data from 2009 through 2013, for flights going to each of the different 15 cities.
+Postcondition: The browser displays a website with a title, and a bar chart with data from 2009 through 2013, for flights going to each of the different 15 cities. If a bar is not being displayed for a specific quarter, it is because there was no data from that quarter.
