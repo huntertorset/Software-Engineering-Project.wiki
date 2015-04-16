@@ -1,7 +1,7 @@
-Product Name: When To Fly
-Test Case Number: D-1-03
-Author: Larisa Fossum, Dylan McShane, Hunter Torset
-Name: "Is website finalized?”
+Product Name: When To Fly  
+Test Case Number: D-1-03  
+Author: Larisa Fossum, Dylan McShane, Hunter Torset  
+Name: "Is website finalized?”  
 
 Purpose: When successful, this test demonstrates that there are two graphs representing the data: one graph with information of the cost of the flight on the left side, and the number of passengers traveling on the right side. These will correspond to the same quarter, year, and city chosen by the user. 
 
